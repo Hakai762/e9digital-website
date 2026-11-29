@@ -683,16 +683,12 @@ a { color: inherit; }
 .tiles li:hover { border-color: rgba(var(--violet-rgb), .45); }
 
 .included { max-width: 46rem; }
-.price-box {
-  margin-top: 2.25rem;
+.quote-line {
+  margin-top: 2rem;
   max-width: 46rem;
-  padding: 1.5rem 1.5rem;
-  border: 1px solid rgba(var(--accent-rgb), .3);
-  background: rgba(var(--accent-rgb), .06);
-  border-radius: 14px;
-  color: var(--text);
+  color: var(--text-soft);
   font-size: 1.0625rem;
-  line-height: 1.6;
+  line-height: 1.65;
 }
 .small-line {
   margin-top: 1.5rem;
