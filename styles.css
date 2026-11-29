@@ -718,6 +718,20 @@ a { color: inherit; }
 .form:first-child { margin-top: 0; }
 .ticks.included { margin-top: 1.75rem; }
 
+/* Form: hint under an optional field, privacy line under the button */
+.form-row { align-items: start; }
+.field { align-content: start; }
+.field-hint { font-size: .8125rem; color: var(--faint); }
+.form-privacy { font-size: .8125rem; color: var(--faint); line-height: 1.5; }
+.form-privacy a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+.form-privacy a:hover { color: var(--text); text-decoration-color: var(--accent); }
+
+/* Plain text pages (privacy notice) */
+.prose p { max-width: 44rem; color: var(--text-soft); font-size: 1.0625rem; line-height: 1.7; }
+.prose p + p { margin-top: 1.25rem; }
+.prose a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
+.prose a:hover { text-decoration-color: var(--accent); }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

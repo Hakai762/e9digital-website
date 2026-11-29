@@ -64,7 +64,8 @@ def head(title, desc, path, og_title):
 '''
 
 
-def header(home):
+def header(home, book='#contact'):
+    # book: where "Book a call" goes. Pages without a form send it to the homepage form.
     p = '' if home else '/'
     brand = '#top' if home else '/'
     return f'''
@@ -77,7 +78,7 @@ def header(home):
         <li><a href="{p}#about">About</a></li>
         <li><a href="{p}#contact">Contact</a></li>
       </ul>
-      <a class="btn btn-primary btn-sm" href="#contact">Book a call</a>
+      <a class="btn btn-primary btn-sm" href="{book}">Book a call</a>
     </nav>
   </div>
 </header>
@@ -113,11 +114,16 @@ def form(selected, intro=True):
               <input type="email" id="cf-email" name="email" autocomplete="email" required>
             </div>
             <div class="field">
-              <label for="cf-service">Service</label>
-              <select id="cf-service" name="service">
-{opts}
-              </select>
+              <label for="cf-phone">Mobile <span class="optional">(optional)</span></label>
+              <input type="tel" id="cf-phone" name="phone" autocomplete="tel" aria-describedby="cf-phone-hint">
+              <p class="field-hint" id="cf-phone-hint">If you'd prefer a call.</p>
             </div>
+          </div>
+          <div class="field">
+            <label for="cf-service">Service</label>
+            <select id="cf-service" name="service">
+{opts}
+            </select>
           </div>
           <div class="field">
             <label for="cf-message">Message</label>
@@ -127,6 +133,7 @@ def form(selected, intro=True):
             <button type="submit" class="btn btn-primary" id="cf-submit">Send message</button>
             <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
           </div>
+          <p class="form-privacy">Your details are only used to reply to your enquiry. <a href="/privacy/">Privacy notice</a></p>
         </form>'''
 
 
@@ -138,6 +145,7 @@ FOOTER = '''
     <ul class="footer-list">
       <li>&copy; 2026 E9 Digital</li>
       <li>Available in person or online</li>
+      <li><a href="/privacy/">Privacy</a></li>
     </ul>
   </div>
 </footer>
@@ -413,3 +421,29 @@ private = head('Private AI & agents | E9 Digital',
   </section>
 ''' + enquiry_section('Private AI & agents') + '\n</main>\n' + FOOTER
 write('private-ai/index.html', private)
+
+# ───────────────────────── /privacy/ ─────────────────────────
+privacy = head('Privacy notice | E9 Digital',
+               'How E9 Digital uses the details you enter in the enquiry form.',
+               '/privacy/', 'Privacy notice | E9 Digital') + header(False, book='/#contact') + '''
+<main id="main">
+
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="wrap">
+      <h1 id="page-title">Privacy notice</h1>
+    </div>
+  </section>
+
+  <section class="section section-follow" aria-label="Privacy notice text">
+    <div class="wrap prose">
+      <p>E9 Digital collects the details you enter in the enquiry form: your name, company, email address, mobile number (if given), the service you're interested in and your message.</p>
+      <p>These details are used only to reply to your enquiry and to arrange any follow-up you ask for. They are never sold or shared for marketing.</p>
+      <p>The form is processed by Web3Forms, which delivers your enquiry to E9 Digital by email.</p>
+      <p>Enquiry details are kept only as long as needed to deal with your enquiry and any work that follows, and are deleted within 12 months if no work goes ahead.</p>
+      <p>You can ask to see, correct or delete your details at any time by sending a request through the <a href="/#contact">enquiry form</a>.</p>
+    </div>
+  </section>
+
+</main>
+''' + FOOTER
+write('privacy/index.html', privacy)

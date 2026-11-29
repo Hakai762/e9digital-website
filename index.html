@@ -165,16 +165,21 @@
               <input type="email" id="cf-email" name="email" autocomplete="email" required>
             </div>
             <div class="field">
-              <label for="cf-service">Service</label>
-              <select id="cf-service" name="service">
+              <label for="cf-phone">Mobile <span class="optional">(optional)</span></label>
+              <input type="tel" id="cf-phone" name="phone" autocomplete="tel" aria-describedby="cf-phone-hint">
+              <p class="field-hint" id="cf-phone-hint">If you'd prefer a call.</p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-service">Service</label>
+            <select id="cf-service" name="service">
                 <option value="AI Workshop – half day">AI Workshop – half day</option>
                 <option value="AI Workshop – full day">AI Workshop – full day</option>
                 <option value="AI Builder – 1 week">AI Builder – 1 week</option>
                 <option value="AI Builder – 2 weeks">AI Builder – 2 weeks</option>
                 <option value="Private AI &amp; agents">Private AI &amp; agents</option>
                 <option value="Not sure" selected>Not sure</option>
-              </select>
-            </div>
+            </select>
           </div>
           <div class="field">
             <label for="cf-message">Message</label>
@@ -184,6 +189,7 @@
             <button type="submit" class="btn btn-primary" id="cf-submit">Send message</button>
             <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
           </div>
+          <p class="form-privacy">Your details are only used to reply to your enquiry. <a href="/privacy/">Privacy notice</a></p>
         </form>
       </div>
     </div>
@@ -196,6 +202,7 @@
     <ul class="footer-list">
       <li>&copy; 2026 E9 Digital</li>
       <li>Available in person or online</li>
+      <li><a href="/privacy/">Privacy</a></li>
     </ul>
   </div>
 </footer>
