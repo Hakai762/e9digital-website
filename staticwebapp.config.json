@@ -1,0 +1,5 @@
+{
+  "routes": [
+    { "route": "/_build/*", "statusCode": 404 }
+  ]
+}
