@@ -10,7 +10,7 @@ Every push to `main` deploys to the live site through the GitHub Action in `.git
 - `styles.css` and `site.js`: shared by all pages
 - `og-image.png`: link preview image for LinkedIn and other sites
 - `sitemap.xml`, `robots.txt`: for search engines
-- `staticwebapp.config.json`: Azure settings (stops `/_build/` being served)
+- `staticwebapp.config.json`: Azure settings (stops `/_build/`, `/README.md` and `/CLAUDE.md` being served)
 
 ## Regenerating the pages
 
