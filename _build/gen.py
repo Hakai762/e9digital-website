@@ -347,7 +347,7 @@ builder = head('AI Builder programme | E9 Digital',
                'Your team learns to build the tools your business needs, without hiring developers, working on a real problem from your business. 1 or 2 weeks, in person or online.',
                '/builder/', 'AI Builder programme | E9 Digital') + header(False) + '\n<main id="main">\n' + page_hero(
     'AI Builder programme',
-    'Your team learns to build the tools your business needs, without hiring developers. They work on a real problem from your business and finish with a working, secure tool. Your team also learns the basics of managing data and putting tools online, so they can keep building on their own.') + f'''
+    'Your team learns to build the tools your business needs, without hiring developers. They work on a real problem from your business and finish with a working, secure tool.') + f'''
   <section class="section" aria-labelledby="how-title">
     <div class="wrap">
       <h2 class="section-title" id="how-title">How it works</h2>
@@ -451,6 +451,8 @@ privacy = head('Privacy notice | E9 Digital',
       <p>The form is processed by Web3Forms, which delivers your enquiry to E9 Digital by email.</p>
       <p>Enquiry details are kept only as long as needed to deal with your enquiry and any work that follows, and are deleted within 12 months if no work goes ahead.</p>
       <p>You can ask to see, correct or delete your details at any time by sending a request through the <a href="/#contact">enquiry form</a>.</p>
+      <p>E9 Digital is responsible for the personal details collected through this website.</p>
+      <p>If you're unhappy with how your details have been handled, you can complain to the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
     </div>
   </section>
 
