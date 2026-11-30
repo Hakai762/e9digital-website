@@ -732,6 +732,23 @@ a { color: inherit; }
 .prose a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--line-strong); }
 .prose a:hover { text-decoration-color: var(--accent); }
 
+/* Private AI: single highlighted card with the soft violet glow */
+.foundation {
+  margin-top: 1.75rem;
+  max-width: 46rem;
+  padding: 1.75rem 1.75rem 1.9rem;
+  border: 1px solid rgba(var(--violet-rgb), .35);
+  background:
+    linear-gradient(180deg, rgba(var(--violet-rgb), .08), rgba(var(--violet-rgb), .03)),
+    var(--bg-sunk);
+  border-radius: 16px;
+  box-shadow: 0 0 0 1px rgba(var(--violet-rgb), .1), 0 0 70px -18px rgba(var(--violet-rgb), .45);
+  color: var(--text-soft);
+  font-size: clamp(1.0625rem, 1rem + .3vw, 1.1875rem);
+  line-height: 1.65;
+}
+@media (min-width: 40rem) { .foundation { padding: 2rem 2.25rem 2.1rem; } }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }

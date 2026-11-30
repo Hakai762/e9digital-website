@@ -262,7 +262,7 @@ home = head('E9 Digital | Practical AI training and support for businesses', HOM
       "A hands-on session built around your team's real work. Everyone leaves knowing which tools to use, how to get good results, and what information to keep out of them.",
       "From £1,250 + VAT")}
 {card("/builder/", ["1 or 2 weeks", "In person or online"], "AI Builder programme", "Your team builds the tools your business needs.",
-      "Guided training that takes your team from using chatbots to building secure tools of their own, on a real problem in your business. Everything they build belongs to you.",
+      "Guided training that takes your team from using chatbots to building secure tools of their own, including how to manage the data and put them online. Everything they build belongs to you.",
       "Tailored quote")}
 {card("/private-ai/", ["12 months' support"], "Private AI & agents", "Your own AI, under your control.",
       "A private AI workspace for your business, with your own team of AI agents handling the repetitive work. Designed around how you operate, with support for a year.",
@@ -340,14 +340,14 @@ write('workshop/index.html', workshop)
 
 # ───────────────────────── /builder/ ─────────────────────────
 steps = ['Choose a real problem worth solving', 'Plan the tool together', 'Build it step by step with AI',
-         'Make it safe: who can see what, backups, and a test copy before it goes live',
+         'Make it safe and get it online: storing your data properly, who can see what, backups, and a test copy before it goes live',
          'Launch it, and learn how to maintain and improve it']
 steps_html = '\n'.join(f'        <li>{e(s)}</li>' for s in steps)
 builder = head('AI Builder programme | E9 Digital',
                'Your team learns to build the tools your business needs, without hiring developers, working on a real problem from your business. 1 or 2 weeks, in person or online.',
                '/builder/', 'AI Builder programme | E9 Digital') + header(False) + '\n<main id="main">\n' + page_hero(
     'AI Builder programme',
-    'Your team learns to build the tools your business needs, without hiring developers. They work on a real problem from your business and finish with a working, secure tool.') + f'''
+    'Your team learns to build the tools your business needs, without hiring developers. They work on a real problem from your business and finish with a working, secure tool. Your team also learns the basics of managing data and putting tools online, so they can keep building on their own.') + f'''
   <section class="section" aria-labelledby="how-title">
     <div class="wrap">
       <h2 class="section-title" id="how-title">How it works</h2>
@@ -364,9 +364,12 @@ builder = head('AI Builder programme | E9 Digital',
 {option("1 week", "Up to 4 people", None, [
     "Five guided days, which can be spread over two to three weeks",
     "A working, secured tool built on your real problem",
+    "Training on storing and managing your business data",
+    "Training on putting tools online and keeping them running",
     "A playbook for building the next one",
 ])}
 {option("2 weeks", "Up to 4 people", None, [
+    "More advanced topics, such as connecting tools together, automating tasks and stronger security",
     "A second week of hands-on practice: your team builds a second tool or extends the first",
     "Daily check-ins and two review sessions",
     "A final review of everything built, so it's safe to rely on",
@@ -401,6 +404,13 @@ private = head('Private AI & agents | E9 Digital',
     </div>
   </section>
 
+  <section class="section section-follow" aria-labelledby="foundation-title">
+    <div class="wrap">
+      <h2 class="section-title" id="foundation-title">A foundation to build on</h2>
+      <p class="foundation">Your private AI environment isn't a finished product. It's a secure foundation your business owns. With the training included, your team can go on to create new tools, assistants and automations whenever you need them, all inside an environment you control.</p>
+    </div>
+  </section>
+
   <section class="section section-follow" aria-labelledby="included-title">
     <div class="wrap">
       <h2 class="section-title" id="included-title">What's included</h2>
@@ -409,7 +419,7 @@ private = head('Private AI & agents | E9 Digital',
     "A private AI workspace set up inside your business's own Microsoft environment",
     "AI agents designed around how your business runs, each with a clear job",
     "Clear controls: nothing is sent, spent or deleted without a person approving it",
-    "Training for your team",
+    "Training for your team on using the environment and building on it",
     "12 months of support, with new agents added as your business grows",
 ])}
       </ul>
