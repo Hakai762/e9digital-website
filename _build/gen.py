@@ -262,7 +262,7 @@ home = head('E9 Digital | Practical AI training and support for businesses', HOM
       "A hands-on session built around your team's real work. Everyone leaves knowing which tools to use, how to get good results, and what information to keep out of them.",
       "From £1,250 + VAT")}
 {card("/builder/", ["1 or 2 weeks", "In person or online"], "AI Builder programme", "Your team builds the tools your business needs.",
-      "Guided training that takes your team from using chatbots to building secure tools of their own, including how to manage the data and put them online. Everything they build belongs to you.",
+      "Guided training that takes your team from using chatbots to building secure tools of their own, including database and cloud basics. Everything they build belongs to you.",
       "Tailored quote")}
 {card("/private-ai/", ["12 months' support"], "Private AI & agents", "Your own AI, under your control.",
       "A private AI workspace for your business, with your own team of AI agents handling the repetitive work. Designed around how you operate, with support for a year.",
@@ -340,7 +340,7 @@ write('workshop/index.html', workshop)
 
 # ───────────────────────── /builder/ ─────────────────────────
 steps = ['Choose a real problem worth solving', 'Plan the tool together', 'Build it step by step with AI',
-         'Make it safe and get it online: storing your data properly, who can see what, backups, and a test copy before it goes live',
+         'Make it safe and get it online: a proper database, cloud hosting, who can see what, backups, and a test copy before it goes live',
          'Launch it, and learn how to maintain and improve it']
 steps_html = '\n'.join(f'        <li>{e(s)}</li>' for s in steps)
 builder = head('AI Builder programme | E9 Digital',
@@ -364,12 +364,12 @@ builder = head('AI Builder programme | E9 Digital',
 {option("1 week", "Up to 4 people", None, [
     "Five guided days, which can be spread over two to three weeks",
     "A working, secured tool built on your real problem",
-    "Training on storing and managing your business data",
-    "Training on putting tools online and keeping them running",
+    "Database basics: storing, organising and protecting your business data",
+    "Cloud basics: putting tools online, keeping them running and keeping costs under control",
     "A playbook for building the next one",
 ])}
 {option("2 weeks", "Up to 4 people", None, [
-    "More advanced topics, such as connecting tools together, automating tasks and stronger security",
+    "More advanced database and cloud skills, plus connecting tools together, automating tasks and stronger security",
     "A second week of hands-on practice: your team builds a second tool or extends the first",
     "Daily check-ins and two review sessions",
     "A final review of everything built, so it's safe to rely on",
